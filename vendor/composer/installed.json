@@ -1,0 +1,27 @@
+{
+    "packages": [
+        {
+            "name": "sendpulse/rest-api",
+            "version": "1.0.0",
+            "version_normalized": "1.0.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/sendpulse/sendpulse-rest-api-php.git",
+                "reference": "master"
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "type": "library",
+            "installation-source": "source",
+            "autoload": {
+                "psr-4": {
+                    "Sendpulse\\RestApi\\": "src/"
+                }
+            },
+            "install-path": "../sendpulse/rest-api"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

@@ -1,0 +1,31 @@
+{
+  "name": "yourname/sendpulse-cf7-integration",
+  "description": "Sync CF7 to SendPulse using official REST API SDK",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "repositories": [
+    {
+      "type": "package",
+      "package": {
+        "name": "sendpulse/rest-api",
+        "version": "1.0.0",
+        "source": {
+          "url": "https://github.com/sendpulse/sendpulse-rest-api-php.git",
+          "type": "git",
+          "reference": "master"
+        },
+        "autoload": {
+          "psr-4": {
+            "Sendpulse\\RestApi\\": "src/"
+          }
+        },
+        "require": {
+          "php": ">=7.4"
+        }
+      }
+    }
+  ],
+  "require": {
+    "sendpulse/rest-api": "1.0.0"
+  }
+}
